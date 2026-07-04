@@ -140,12 +140,6 @@ CLOUDINARY_API_SECRET=your_cloudinary_api_secret
 # Gemini AI
 GEMINI_API_KEY=your_gemini_api_key
 CHATBOT_USER_ID=your_bot_user_id_in_mongodb
-
-# Optional AWS helpers
-AWS_ACCESS_KEY=your_aws_access_key
-AWS_SECRET_KEY=your_aws_secret_key
-AWS_REGION=ap-southeast-1
-AWS_BUCKET=your_bucket_name
 ```
 
 ### Run Development Server
